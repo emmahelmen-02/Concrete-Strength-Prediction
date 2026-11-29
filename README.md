@@ -28,7 +28,7 @@ Prosjektet undersøker hvordan oppbygningen av kunstige nevrale nettverk (ANN) o
 4. Kjør `betongfasthet_.py`.
 
 Programmet trener og evaluerer fire ANN-modeller og genererer resultattabeller og figurer.
-Alle modeller må krysses ut før programmet kjører videre.
+Figurvinduene må lukkes fortløpende for at programmet skal fortsette kjøringen.
 
 ## Datasett
 
